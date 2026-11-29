@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2026-11-29-001",
+    "date": "2026-11-29",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "The Week That Will Show Washington’s AI Party Is Over",
+    "summary": "Nvidia CEO Jensen Huang is due back in Washington in a week expected to bring tougher congressional oversight of the AI industry. The piece argues the period of light-touch federal treatment of AI companies is ending as lawmakers push for tighter regulation.",
+    "link": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-11-29-002",
+    "date": "2026-11-29",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+    "summary": "Investors have poured billions into AI-driven drug discovery on the expectation that more powerful models will crack long-intractable problems, as they have in other parts of tech. The article reports that biology is proving messier than that thesis assumes, tempering hopes for rapid breakthroughs.",
+    "link": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+    "category": "Science & Health",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-11-29-003",
+    "date": "2026-11-29",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
+    "summary": "AI training-data startup Mercor, which serves OpenAI and Anthropic and was recently valued at $20 billion, plans to open an office in Asia next year, according to people familiar with the plan. Ahead of the opening, the San Francisco company has been sounding out several Chinese AI model developers about demand for its data and services.",
+    "link": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  }
+]
