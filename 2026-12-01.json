@@ -260,5 +260,315 @@
     "category": "Technology & AI",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-001",
+    "date": "2026-12-02",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ CEO Brief",
+    "title": "Warren Buffett, the 'Oracle of Omaha,' Dies at 96",
+    "summary": "Warren Buffett, who built Berkshire Hathaway into a roughly $1.2 trillion conglomerate through value investing and long-term ownership of companies such as Apple, Coca-Cola and American Express, died Tuesday at 96. The WSJ's CEO Brief highlighted his habit of publicly crediting Berkshire's managers and his succession planning that put Greg Abel in charge, while other coverage noted his pledge to give away the bulk of his fortune, more than $150 billion of which now falls to his three children to distribute.",
+    "link": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d",
+    "category": "Markets & Finance",
+    "also_covered_by": [
+      "WSJ Morning Download",
+      "WSJ Personal Finance News",
+      "Bloomberg Canada Daily",
+      "The Logic Briefing",
+      "The Globe and Mail Business Brief"
+    ],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-02-002",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "Bosses Must Treat Digital Breaches as More Than Tech Issues, Warns Canada's Cybersecurity Chief",
+    "summary": "Scott Jones, head of the Communications Security Establishment, told an Ottawa cybersecurity conference that executives must treat cyber incidents as operational and economic risks rather than leaving them to IT departments. He spoke as the federal government fought a wave of AI-assisted intrusions that compromised the system managing export and import approvals for sensitive goods; Defence Minister David McGuinty said Wednesday the breaches had been contained.",
+    "link": "https://thelogic.co/news/cybersecurity-ai-breach-leadership/",
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "The Logic"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-003",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "TD Taps Google Executive as Chief AI Officer",
+    "summary": "TD Bank appointed Jason Cowles, who led Google's North American AI transformation and consulting business, as chief AI officer effective Jan. 4, reporting to global corporate services head Paul Whitehead. The hire reflects intensifying competition for AI talent among Canada's big banks; TD generated $195 million from AI in the first nine months of fiscal 2026 and targets $1 billion in annualized value over the medium term.",
+    "link": "https://thelogic.co/briefing/td-taps-google-executive-as-chief-ai-officer/",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-004",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "Scotiabank's Data-Centre Lending Reaches $3.6B as It Ramps Up Cybersecurity Spending",
+    "summary": "Data centres make up about 35% of Scotiabank's $10.4-billion technology loan book, and the bank plans to spend nearly $6 billion on technology in fiscal 2027, with 10% to 15% earmarked for cybersecurity. Scotiabank reported fourth-quarter profit of $2.78 billion, up 26%, but its shares slipped after revenue and net interest income missed expectations.",
+    "link": "https://thelogic.co/briefing/scotiabanks-data-centre-lending-reaches-3-6b-as-it-ramps-up-cybersecurity-spending/",
+    "category": "Canadian Business",
+    "also_covered_by": [
+      "Bloomberg Canada Daily"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-005",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "BMO Has Generated More Than $100M in Value From AI So Far, CEO Says",
+    "summary": "Bank of Montreal CEO Darryl White said the bank has already realized more than 10% of its $1-billion AI value target for fiscal 2030. BMO reported fourth-quarter profit of $2.52 billion, up 10% and ahead of estimates, driven by strong Canadian and U.S. banking results, and said it is slightly ahead of schedule on its 15% return-on-equity goal for fiscal 2027.",
+    "link": "https://thelogic.co/briefing/bmo-has-generated-more-than-100m-in-value-from-ai-so-far-ceo-says/",
+    "category": "Canadian Business",
+    "also_covered_by": [
+      "Bloomberg Canada Daily"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-006",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "Telus Health Sells Retirement and Benefits Business to PE Firm for $725M",
+    "summary": "Telus agreed to sell Telus Health's retirement and benefits consulting, administration and technology business to Birch Hill Equity Partners for about $725 million as CEO Victor Dodig refocuses on core operations and cuts debt. Telus said it is running formal divestment processes for its health divisions while fending off a takeover bid from Quebecor.",
+    "link": "https://thelogic.co/briefing/telus-health-sells-retirement-and-benefits-business-to-pe-firm-for-725m/",
+    "category": "Canadian Business",
+    "also_covered_by": [
+      "Bloomberg Canada Daily"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-007",
+    "date": "2026-12-02",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Enbridge Open to Joining Carney's Million-Barrel Canada Pipeline",
+    "summary": "Outgoing Enbridge CEO Greg Ebel said the company is optimistic about the government-backed, $43.7-billion Pacific Link oil pipeline to British Columbia's coast and could participate if the economics work, calling Ottawa's 2016 rejection of Northern Gateway a major geopolitical mistake. Enbridge also guided to $11 billion in 2027 growth spending and a 5.5% rise in adjusted EBITDA.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/enbridge-enb-open-to-joining-carney-s-1-million-barrel-canada-pipeline",
+    "category": "Energy & Commodities",
+    "also_covered_by": [
+      "The Logic Briefing"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-008",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "Canada Strong Notes Will Put Economic Nationalism to the Test",
+    "summary": "Ottawa plans to launch principal-protected Canada Strong Notes in early 2027, returning to retail debt sales nearly a decade after ending Canada Savings Bonds, with returns tied to the new Canada Strong sovereign wealth fund. Experts are divided on whether the government can offer competitive returns without exposing taxpayers to undue risk, and Finance has not said who would absorb any shortfall.",
+    "link": "https://thelogic.co/news/analysis/canada-strong-notes-questions/",
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "The Logic"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-009",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "Waterloo's GovAI Raises US$10M to Automate City Hall Paperwork",
+    "summary": "Inovia Capital led a US$10-million Series A for GovAI, bringing the Waterloo startup's total funding to US$18 million. The company, whose founders previously sold procurement software firm Bonfire for US$108 million, says more than 200 local governments in Canada and the U.S. use its software for council reports, records requests and accessible documents.",
+    "link": "https://thelogic.co/briefing/waterloos-govai-raises-us10m-to-automate-city-hall-paperwork/",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-010",
+    "date": "2026-12-02",
+    "source": "The Logic",
+    "newsletter": "The Logic Briefing",
+    "title": "Canadian-Led Bird Sells E-Scooter Assets to Rival Bolt",
+    "summary": "Estonia-based Bolt agreed to buy Bird's technology and apps, plus operations in selected markets including Canada, from Third Lane Mobility, the Toronto-backed parent of Bird and Spin, for an undisclosed sum. The deal follows Bird pulling out of dozens of cities and comes as Bolt expands in North America amid IPO speculation.",
+    "link": "https://thelogic.co/briefing/canadian-led-bird-sells-e-scooter-assets-to-rival-bolt/",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-011",
+    "date": "2026-12-02",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Would You Take Money Advice From ChatGPT?",
+    "summary": "The Globe had financial advisers review answers from ChatGPT, Claude and Gemini on RRSP-versus-mortgage and layoff-planning scenarios, and found the chatbots have improved, knowing provincial tax rules and rates of return. Their main weakness was failing to ask for missing personal details; ChatGPT performed best because its follow-up questions most resembled an adviser's.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-012",
+    "date": "2026-12-02",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Carney's Deficit Plan to Boost Investment Wins Praise From Poloz",
+    "summary": "Former Bank of Canada Governor Stephen Poloz endorsed Prime Minister Mark Carney's plan to run deficits to jump-start lagging business investment, calling the government's tilt toward investment the right philosophy. Separately, former chief trade negotiator Steve Verheul warned that rushing a tariff-inclusive trade deal with the U.S. could set a bad precedent ahead of the USMCA review.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/carney-s-deficit-plan-to-boost-investment-wins-praise-from-poloz",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-013",
+    "date": "2026-12-02",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Hedge Funds Emerge as Shadow Dealers in Government Bond Market",
+    "summary": "Hedge funds are buying a growing share of debt from governments with record borrowing needs, but that demand may not hold when market conditions deteriorate. The Bank of Canada has repeatedly warned that hedge funds could rapidly unwind positions in a downturn.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-funds-emerge-as-shadow-dealers-in-government-bond-market",
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-014",
+    "date": "2026-12-02",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Wall Street Veterans Lean on AI for Canadian Infor's Global Push",
+    "summary": "Toronto-based Infor Financial Group is expanding internationally, adding 12 new partners across several countries while about 20 junior staff in Canada handle AI-assisted analysis. The firm aims to win deals bringing foreign investors into Canadian projects.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-02/wall-street-veterans-lean-on-ai-for-canadian-infor-s-global-push",
+    "category": "Professional Services",
+    "also_covered_by": [
+      "The Logic Briefing"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-015",
+    "date": "2026-12-02",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Micron CEO Still Sees Memory Crunch Lasting Through 2028",
+    "summary": "Micron CEO Sanjay Mehrotra told a UBS conference that memory supply will be tighter in 2027 and 2028 than in 2026, citing strong demand and pricing and new long-term supply agreements with customers. At the same event, Nvidia CFO Colette Kress said the world needs neoclouds, sending CoreWeave and Nebius shares up 8% and 10%.",
+    "link": "https://www.wsj.com/tech/micron-ceo-still-sees-memory-crunch-lasting-through-2028-01c52749",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-016",
+    "date": "2026-12-02",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet",
+    "summary": "Alphabet's Waymo chose Advanced Micro Devices to supply embedded processors under a new multiyear agreement. The chips will support perception, planning and real-time vehicle control in Waymo's robotaxi fleet.",
+    "link": "https://www.wsj.com/business/autos/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet-b027adc8",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-017",
+    "date": "2026-12-02",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Pro Cybersecurity",
+    "title": "Bank Regulators Fortify Cybersecurity Protections",
+    "summary": "Senior officials from the OCC, Federal Reserve Board, FDIC and NCUA told the House Financial Services Committee they are strengthening defenses of their own systems as digital threats accelerate. They pointed to new executive security hires and higher cyber spending.",
+    "link": "https://www.wsj.com/pro/cybersecurity/bank-regulators-fortify-cybersecurity-protections-9065e8da",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-018",
+    "date": "2026-12-02",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Pro Cybersecurity",
+    "title": "Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up",
+    "summary": "Okta raised its full-year revenue forecast to $3.241 billion to $3.245 billion, from $3.216 billion to $3.226 billion, after large customer deals lifted third-quarter results. Customers with deals worth at least $1 million rose 21% to 630, helped by renewed security focus as companies adopt AI.",
+    "link": "https://www.wsj.com/business/earnings/okta-lifts-outlook-as-revenue-grows-ai-offerings-ramp-up-36fe0fd8",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "WSJ Morning Download"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-019",
+    "date": "2026-12-02",
+    "source": "Anthropic",
+    "newsletter": "Enterprise AI Executive",
+    "title": "Anthropic Reveals Highest-Value AI Use Cases",
+    "summary": "An Anthropic report based on 66 interviews at 58 U.S. customers found 55% of AI use cases increased output, while 19% cut costs and 19% produced no value. Few firms reported AI-driven layoffs, but two-thirds are hiring less and many have cut contractors; the highest-value deployments involved reorganizing roles around the bottleneck tasks AI cannot do.",
+    "link": "https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-020",
+    "date": "2026-12-02",
+    "source": "Boston Consulting Group",
+    "newsletter": "Enterprise AI Executive",
+    "title": "Where AI Threatens Your Advantage",
+    "summary": "BCG analyzed 3,669 public companies with at least $1 billion in revenue that outgrew their industries and found the share linking AI to growth initiatives rose from 4.9% before generative AI to 12.7% after. It says AI disruption risk is highest for advantages built on talent, R&D and go-to-market, and lays out four strategic responses.",
+    "link": "https://web-assets.bcg.com/pdf-src/prod-live/ai-reshaping-corporate-growth-strategy.pdf",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-021",
+    "date": "2026-12-02",
+    "source": "Andreessen Horowitz",
+    "newsletter": "Enterprise AI Executive",
+    "title": "How AI Agents Decide What to Buy",
+    "summary": "Andreessen Horowitz and The Prompting Company ran 11,307 tests of four shopping agents and found a pick by one agent matched another's 73% of the time. Agents favoured better return policies and trusted sellers over lower prices, and completed checkout in 81% of runs on guest-checkout stores but stalled on every store requiring a login.",
+    "link": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-022",
+    "date": "2026-12-02",
+    "source": "Mobile World Live",
+    "newsletter": "Mobile World Live",
+    "title": "Meta Prices Muse Charm at $299 With a Year of 5G",
+    "summary": "Meta is selling its Muse Charm AI pendant for $299, bundled with 12 months of Verizon 5G service in the U.S. The pricing is a bet that growing interest in personal AI agents will drive consumer demand for dedicated wearables.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-023",
+    "date": "2026-12-02",
+    "source": "Mobile World Live",
+    "newsletter": "Mobile World Live",
+    "title": "Millicom Extends Footprint to 13 Markets",
+    "summary": "Millicom completed its $1.7-billion acquisition of Entel Peru, expanding its Latin American presence to 13 markets. The company described the deal as a significant milestone in its regional growth strategy.",
+    "link": null,
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-02-024",
+    "date": "2026-12-02",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Nvidia's Desktop Chips Become China's Fallback for AI Training",
+    "summary": "Chinese AI firms are turning to Nvidia's RTX Pro 5500 and 6000 desktop-class chips as a fallback for model training amid restrictions on more powerful data-centre processors. The shift highlights how export limits are pushing Chinese developers toward lower-end hardware.",
+    "link": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
