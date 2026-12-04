@@ -633,8 +633,16 @@
       "domain": "a16z.com",
       "auto_discovered": true,
       "note": "Auto-added 2026-12-02; primary source of a shopping-agent study relayed in Enterprise AI Executive."
+    },
+    {
+      "rank": 85,
+      "name": "BBC",
+      "newsletter_name": "BBC",
+      "domain": "bbc.com",
+      "auto_discovered": true,
+      "note": "Auto-added 2026-12-04; primary source of an item relayed in WSJ Pro Cybersecurity (U.K. ransom payment ban)."
     }
   ],
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-04",
   "notes": "Sources below rank 5 are auto-discovered from the inbox. New sources are appended to other_sources with a rank of 6+ and trigger a post-run review prompt. The Logic (rank 5) is prioritized over The Globe and Mail (rank 6) per user preference set 2026-05-13."
 }
