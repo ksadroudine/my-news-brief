@@ -1100,5 +1100,67 @@
     "category": "Business & Strategy",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-06-001",
+    "date": "2026-12-06",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Heard on the Street",
+    "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+    "summary": "Heard on the Street argues that Nvidia's disclosure of material weaknesses in its internal controls, tied to the conduct of CEO Jensen Huang and another senior executive, has turned a personal scandal into a financial-reporting problem. Investors now want assurance that the chip maker's past results remain reliable and that its auditor still stands behind them.",
+    "link": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27",
+    "category": "Markets & Finance",
+    "also_covered_by": [
+      "WSJ Technology"
+    ],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-06-002",
+    "date": "2026-12-06",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Technology",
+    "title": "Jensen Huang in the Hot Seat",
+    "summary": "Nvidia CEO Jensen Huang spent two days testifying under oath before the Senate Banking Committee on export-control compliance, the company's ties to the Trump administration and his extramarital affairs. The hearings revealed that Huang had floated hiring Alice Huang in May, after she became a target of chip-smuggling probes, and senators discussed widening the inquiry to Nvidia's board and cabinet officials.",
+    "link": "https://www.wsj.com/tech/jensen-huang-in-the-hot-seat-37df7997",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-06-003",
+    "date": "2026-12-06",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Eager Latin America Is a World Away From the Data-Center Backlash",
+    "summary": "A wave of investment is making Latin America a new frontier for the global data-center buildout. Unlike in the U.S. and other markets where local opposition to large facilities is growing, governments and communities in the region are largely courting the projects.",
+    "link": "https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-06-004",
+    "date": "2026-12-06",
+    "source": "The Information",
+    "newsletter": "The Information",
+    "title": "Will Anthropic Mint Cash or Torch It? Wall Street Can’t Agree.",
+    "summary": "Analyst projections for the newly public Anthropic diverge widely on how much cash it will generate or burn, even as OpenAI forecasts cash burn of $45 billion this year and $40 billion next year. The spread reflects uncertainty over how fast Anthropic's models become cheaper to run and how much it will spend building its own data centers.",
+    "link": "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-06-005",
+    "date": "2026-12-06",
+    "source": "The Information",
+    "newsletter": "The Information",
+    "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI",
+    "summary": "Businesses are adopting Google's Gemini 4 models, released over the past two months, helping the company re-emerge as a frontier competitor to Anthropic and OpenAI. Customers such as Replit and Rippling have built the models into software engineering and internal operations, and independent evaluations rank them close to rival equivalents.",
+    "link": "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
