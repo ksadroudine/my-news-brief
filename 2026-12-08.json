@@ -1162,5 +1162,53 @@
     "category": "Culture & Ideas",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-13-001",
+    "date": "2026-12-13",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+    "summary": "The Journal examines a proposed latency-based check, timed to about one millisecond, that would verify where Nvidia's advanced AI chips are physically operating and help stop them from being diverted to China. The idea is championed by the only member of Congress with a physics Ph.D., who wants chips' locations tracked. Nvidia CEO Jensen Huang has resisted such tracking requirements.",
+    "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-13-002",
+    "date": "2026-12-13",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Technology",
+    "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+    "summary": "New York City Mayor Zohran Mamdani and the City Council reached agreement on the Delivery Protection Act, which would tighten restrictions on how Amazon works with the third-party 'delivery service partners' that bring packages to New Yorkers; a council vote is expected to pass easily on Thursday. Amazon says the bill would raise costs, slow deliveries and put more than 40 small delivery businesses and 5,000 jobs at risk, and it had warned customers of up to $5 extra per order. A similar push is under way in Chicago, where backers hope to pass a bill early next year.",
+    "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-13-003",
+    "date": "2026-12-13",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Technology",
+    "title": "After SpaceX-Tesla Merger Talks Fail, Musk's Biggest Fans Are Feeling Betrayed",
+    "summary": "Columnist Tim Higgins reports that the collapsed SpaceX–Tesla merger talks have split the retail investors who form Elon Musk's most vocal base of support. Some are now questioning Musk's potential conflicts of interest across his companies and worrying about where Tesla shareholders rank within his broader business empire.",
+    "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-13-004",
+    "date": "2026-12-13",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Heard on the Street",
+    "title": "One Company Has Cracked the Code to Selling Luxury Online",
+    "summary": "A Heard on the Street column argues that one online retailer has found a sustainable model for e-commerce in luxury goods by keeping its offering high-end rather than relying on discounts. The piece notes that online bargains on luxury items are becoming harder to find as the sector pulls back on markdowns.",
+    "link": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
