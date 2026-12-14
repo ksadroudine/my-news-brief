@@ -1210,5 +1210,211 @@
     "category": "Business & Strategy",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-001",
+    "date": "2026-12-14",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is.",
+    "summary": "Employees across many industries have folded AI tools into their daily work, but employers are still struggling to show a payoff, and the tools often add work and create bottlenecks rather than freeing staff for higher-level tasks. The Morning Download notes an Anthropic review that found reading Claude's output could take some of its own sales, finance and engineering staff 35 or more hours a week. A Wharton and GBK Collective survey found the firms with the strongest returns rebuilt workflows around AI and pursued growth rather than just headcount cuts.",
+    "link": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "WSJ Morning Download"
+    ],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-14-002",
+    "date": "2026-12-14",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "OpenAI Debuts GPT-6.3 Astra",
+    "summary": "OpenAI released GPT-6.3 Astra on Friday, saying it beats other leading models on most benchmarks at lower cost and addresses complaints about the version launched less than a month earlier. SoftBank, a major OpenAI investor, rose 6% in Tokyo and Artificial Analysis ranked the model second on its leaderboard. The launch comes as OpenAI's month-over-month sales growth slowed to 3% in November, with corporate sales up just 1%.",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/openai-s-new-model-gets-positive-feedback-after-financial-setbacks-INIrEjgh2zsTenhd2yVf",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "The Information Briefing"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-003",
+    "date": "2026-12-14",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "The Workers Teaching AI How to Run a Factory",
+    "summary": "Manufacturers are using AI tools to capture the hands-on 'tribal knowledge' of veteran workers before they retire. Houston HVAC maker Nailor Industries has employees wear head cameras, and startup Squint turns the footage into translated step-by-step video guides, with 320 built so far. Robot makers such as Tesla and Figure are also paying people to record tasks for humanoid training, while companies say the aim is to fill more than 500,000 open U.S. manufacturing jobs.",
+    "link": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "WSJ Morning Download"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-004",
+    "date": "2026-12-14",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
+    "summary": "Microsoft's Azure cloud-storage service suffered its second major outage in four weeks, knocking out reservation and check-in systems at India's largest airline, IndiGo, which cancelled hundreds of flights. Microsoft attributed the failure to software rather than a security breach. Meta separately restored most services after Facebook, Instagram and WhatsApp went down for tens of thousands of U.S. users.",
+    "link": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-005",
+    "date": "2026-12-14",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Google Unveils Redesigned Personal Agent for Gemini",
+    "summary": "Google introduced a redesigned personal AI agent for its Gemini assistant. The product gives Google a more direct competitor to rival consumer agents including Instinct, Meta's Muse and OpenAI's Dot.",
+    "link": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-006",
+    "date": "2026-12-14",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Heard on the Street",
+    "title": "2027 Will Be the Year of the Chip-Backed Bond",
+    "summary": "Heard on the Street argues that debt secured by AI chips will become a major financing tool in 2027. Shorter-term, chip-backed financing could help credit markets adjust to the heavy borrowing behind the AI data-center build-out.",
+    "link": "https://www.wsj.com/finance/investing/2027-will-be-the-year-of-the-chip-backed-bond-4de4a291",
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-007",
+    "date": "2026-12-14",
+    "source": "The Logic",
+    "newsletter": "The Logic",
+    "title": "Alberta puts the brakes on its data-centre boom with new curbs on power contracts",
+    "summary": "Alberta's grid operator is cutting the threshold at which projects are treated as large loads from 75 megawatts to 20 megawatts. It said some developers had deliberately structured projects to sidestep existing restrictions on connecting power-hungry data centres.",
+    "link": null,
+    "category": "Energy & Commodities",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-008",
+    "date": "2026-12-14",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Paul Martin, former prime minister and finance minister, has died",
+    "summary": "Paul Martin, Liberal prime minister from 2003 to 2006, died on the weekend at 88 and is being remembered chiefly for his record as finance minister, when he steered Canada out of a debt spiral through austerity. Bloomberg highlights his 1998 decision to block the RBC-BMO and TD-CIBC bank mergers, which would have concentrated about 70% of banking assets in two lenders and which is credited with preserving a resilient banking system. Ottawa today faces a similar challenge of boosting bank competition while keeping the system stable.",
+    "link": null,
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "Bloomberg Canada Daily"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-009",
+    "date": "2026-12-14",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Canada and India reach a trade agreement",
+    "summary": "Canada and India have concluded a trade agreement, Canada's third of the year. The deal would reduce or eliminate tariffs on more than 95% of two-way commerce between the countries.",
+    "link": null,
+    "category": "Global Economy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-010",
+    "date": "2026-12-14",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Pump and circumstance: November inflation eases on cheaper fuel",
+    "summary": "Gasoline and furnace oil prices fell roughly 10% to 15% in November, and economists expected headline inflation to drop toward 2.5% from 3.1%, with core inflation edging up on base effects. Statistics Canada's figures, reported by Bloomberg, showed headline CPI slowing to 2.4%, below forecasts and back inside the Bank of Canada's target range. The central bank raised rates on Dec. 9, and markets still expect one or two more hikes next year.",
+    "link": null,
+    "category": "Canadian Business",
+    "also_covered_by": [
+      "Bloomberg Canada Daily"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-011",
+    "date": "2026-12-14",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Miami nice? G20 summit and Lutnick's fight for his job",
+    "summary": "Trump is hosting G20 leaders near Miami, giving Canada a chance to seek relief from U.S. tariffs before Democrats take control of Congress in January, though The Globe reported that Commerce Secretary Howard Lutnick berated Prime Minister Mark Carney at a trade meeting last month. Lutnick is due before the Senate Banking Committee on Thursday over his alleged role in the diversion of Nvidia chips to China, amid calls for his firing. Bloomberg reports Trump and Xi Jinping gave opposing speeches on tariffs as the summit opened.",
+    "link": null,
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "Bloomberg Canada Daily"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-012",
+    "date": "2026-12-14",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Thanks for the memories: Oracle and Micron report this week",
+    "summary": "Oracle reports November-quarter results Monday after its stock fell nearly 50% this year; it projected revenue growth of 30% to 34% to about $21 billion, but analysts expect about $14.4 billion in cash burn from data-centre spending, and it has sold $30 billion of stock since August. Micron reports Thursday with analysts projecting 355% revenue growth on AI-driven memory demand, though its shares have fallen about 40% since June on fears new capacity will end the shortage. Both reports are being watched as tests of the durability of the AI build-out.",
+    "link": null,
+    "category": "Markets & Finance",
+    "also_covered_by": [
+      "The Information Briefing"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-013",
+    "date": "2026-12-14",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Most Canadians Would Rather Carney Wait Out Trump on Trade, Poll Shows",
+    "summary": "A Nanos Research poll found three in five Canadians believe Canada would be better off waiting until President Trump leaves office before pursuing a trade accord with the U.S. The result suggests little public pressure on Prime Minister Mark Carney to rush a deal.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/canadians-want-carney-to-wait-out-trump-on-trade-poll-shows",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-014",
+    "date": "2026-12-14",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Stellantis to Idle Nine North American Plants to Tame Inventory",
+    "summary": "Stellantis will schedule downtime at nine plants across the U.S., Canada and Mexico in early 2027 as it tries to turn its business around. The Windsor, Ontario, assembly plant will be idled from Jan. 4 to mid-February and again for two weeks in mid-March.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/stellantis-to-idle-nine-north-america-plants-to-tame-inventory",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-015",
+    "date": "2026-12-14",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Perplexity and Other Software Buyers Demand Security Fixes Within Hours",
+    "summary": "Perplexity and other corporate software buyers are pressing vendors to patch security flaws within hours rather than days or weeks. The demand reflects a rise in AI-assisted hacking that shortens the window between a vulnerability's discovery and its exploitation.",
+    "link": "https://www.theinformation.com/articles/perplexity-software-buyers-demand-security-fixes-within-hours",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-14-016",
+    "date": "2026-12-14",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "At NeurIPS, Researchers Warn of ‘Winner-Takes-All’ AI Outcome",
+    "summary": "Researchers at the NeurIPS conference warned that the most consequential AI breakthroughs are now happening inside private labs rather than in open research. They cautioned that this could lead to a winner-takes-all outcome in the industry.",
+    "link": "https://www.theinformation.com/articles/neurips-researchers-warn-winner-takes-all-ai-outcome",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
