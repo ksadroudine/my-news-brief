@@ -1,0 +1,207 @@
+[
+  {
+    "id": "2026-12-15-001",
+    "date": "2026-12-15",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Oracle Sits on an AI Knife-Edge",
+    "summary": "Oracle reported fiscal second-quarter cloud revenue up 80% to $14.33 billion and total revenue up 38% to $22.09 billion, and said its data-center build-out through fiscal 2030 is fully funded. But capital spending of nearly $31 billion produced about $24.4 billion of cash burn, roughly $10 billion more than analysts expected, and debt and interest costs are climbing. A Heard on the Street column argues the path to cash generation from its AI-computing business now looks more uncertain, citing power and permitting delays in New Mexico and reliance on customer-supplied hardware and vendor financing.",
+    "link": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+    "category": "Business & Strategy",
+    "also_covered_by": [
+      "WSJ Morning Download",
+      "WSJ AI & Business",
+      "The Information Briefing"
+    ],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-15-002",
+    "date": "2026-12-15",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "OpenAI Makes Pivotal Bet on Voice Interface",
+    "summary": "OpenAI launched Skydive, a ChatGPT desktop feature for macOS that lets users control their computer by speaking or typing, which the company says runs more than 10 times faster than its earlier computer-use tools by streaming a live video feed of the screen and audio directly to the model. It is available to Pro users outside the EEA, Switzerland and the U.K. and to Business Premium users globally. The WSJ frames the shift to voice as comparable to the pre-iPhone smartphone era and one enterprise tech leaders should watch.",
+    "link": "https://www.wsj.com/cio-journal/openai-makes-pivotal-bet-on-voice-interface-b5714abd",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "The Information Briefing"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-003",
+    "date": "2026-12-15",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "AI Squeezes Software Lenders",
+    "summary": "Markdowns on private loans to software companies have hit their highest level since the pandemic, according to MSCI data: as of the second quarter, 14% of such loans were marked down 20% or more and 9% had lost at least half their value. Many smaller software providers borrowed heavily at floating rates during the pandemic and now face customers cutting subscriptions to fund AI tools, squeezing the cash flow needed to service debt.",
+    "link": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0",
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-004",
+    "date": "2026-12-15",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ AI & Business",
+    "title": "The AI Spending Spree Is Biting Back",
+    "summary": "The scramble for data centers, chips and power is cited by Fed officials as one reason inflation is stuck near 3.7%; the Fed raised rates last week for the second time this year and signaled two more hikes in 2027. Higher borrowing costs raise the hurdle for AI projects: junk-rated AI borrowers now pay a record 2.7 percentage points more than comparable non-AI debt, and the S&P 500 has fallen about 8% since September while its equal-weighted version gained 2%. Goldman Sachs estimates companies selling into the AI build-out account for about half of S&P 500 earnings growth.",
+    "link": "https://www.wsj.com/tech/ai/the-ai-spending-spree-is-biting-back-2198dbbd",
+    "category": "Global Economy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-005",
+    "date": "2026-12-15",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Apple Delays Two AI Watch Features Designed to Listen In on Conversations",
+    "summary": "Apple shipped watchOS 27.3 without Siri Recap and Live Rewind, AI features that transcribe and summarize nearby conversations, after a privacy backlash. Apple said it needs time to refine them and gave no new date; New Hampshire's Justice Department is reviewing whether the features comply with state recording and consent laws.",
+    "link": "https://www.wsj.com/tech/apple-delays-two-ai-features-for-watches-designed-to-listen-in-on-conversations-97c534f2",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "The Rundown Tech",
+      "WSJ AI & Business"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-006",
+    "date": "2026-12-15",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "France Fines Meta €275 Million Over Online Ad Practices",
+    "summary": "France's competition authority fined Meta Platforms €275 million ($295.5 million), finding it abused its dominant position in online display advertising on social media. The case centred on Meta restricting which companies could verify whether ads on Facebook and Instagram reached real people rather than bots.",
+    "link": "https://www.wsj.com/tech/meta-fined-nearly-300-million-in-france-over-online-ad-practices-d5095fbe",
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "The Rundown Tech"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-007",
+    "date": "2026-12-15",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Personal Technology",
+    "title": "Apple's Health App Just Got 'Longevity' Update: What to Know",
+    "summary": "Apple released a redesigned Health app that offers AI-generated wellness advice and calculates a user's \"Health Age.\" U.S. users can also order a $119 blood panel from Quest Diagnostics through the app; WSJ's Julie Jargon visited a Los Angeles lab where Apple did some of the testing behind the update.",
+    "link": "https://www.wsj.com/video/apples-health-app-just-got-longevity-update-what-to-know/0EF2A740-30BB-4220-8956-CB6860833969",
+    "category": "Science & Health",
+    "also_covered_by": [
+      "The Rundown Tech"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-008",
+    "date": "2026-12-15",
+    "source": "The Logic",
+    "newsletter": "The Logic",
+    "title": "These tech grads are trading Silicon Valley for hard hats",
+    "summary": "A Logic Journal feature looks at Waterloo students who, squeezed out of entry-level tech jobs by the AI boom, are applying their technical skills to traditional businesses such as construction firms. The story explores how these graduates are helping older industries address productivity problems.",
+    "link": "https://thelogic.co/news/the-big-read/artificial-intelligence-jobs-students-waterloo/",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-009",
+    "date": "2026-12-15",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Canada, Mexico and Brazil Launch Group to Counter Trump's Influence",
+    "summary": "Prime Minister Mark Carney, Mexico's Claudia Sheinbaum and Brazil's Lula announced a partnership on the sidelines of the G20 in Florida to expand trade and investment ties and counter organized crime, and Brazil and Canada said they will open talks on a bilateral trade deal. U.S. Trade Representative Jamieson Greer said a deal with Canada is on the \"five-yard line,\" while Carney said talks have not moved in about a month; the three leaders plan to meet again in 2027.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-canada-and-mexico-launch-group-to-curb-trump-s-influence",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-010",
+    "date": "2026-12-15",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Bank of Canada Warns of Risk Posed by Tech-Driven Selloff",
+    "summary": "Bank of Canada Governor Tiff Macklem warned that a broad selloff in AI-related equities could be amplified by the \"interconnected and sometimes circular financing\" among big tech firms, chipmakers and AI labs. He also advised Canadians to keep some cash on hand in case of a cyberattack, as Finance Minister François-Philippe Champagne met bank CEOs on rising AI-driven cyber threats ahead of a new federal cyber-response plan.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-warns-of-risk-posed-by-tech-driven-selloff",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-011",
+    "date": "2026-12-15",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Mortgage Stress Test on Ottawa's Radar as Banks, Builders Seek Easing",
+    "summary": "Housing Minister Gregor Robertson said Ottawa is weighing changes to how mortgage eligibility is determined, including the stress test for federally regulated lenders, after developers and banks called for looser rules. Separately, national home sales fell 4.4% in November from October as rising interest rates deterred buyers.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-15/mortgage-stress-test-on-ottawa-s-radar-as-banks-builders-seek-easing",
+    "category": "Real Estate",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-012",
+    "date": "2026-12-15",
+    "source": "The Information",
+    "newsletter": "Applied AI",
+    "title": "Hackers' Delight? Cyber Insurance Is Set to Climb Next Year",
+    "summary": "Aon says cyber insurance claims from its clients rose 50% year over year in the September quarter, partly due to AI-assisted hacks, and its head of cyber expects premiums to rise in 2027 after several years of declines. Incident-response services are stretched, with Palo Alto Networks reporting a 30% rise in requests this year, and insurers are asking more detailed questions about clients' defenses against AI-exploited vulnerabilities.",
+    "link": null,
+    "category": "Professional Services",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-013",
+    "date": "2026-12-15",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Nvidia's Chip Rental Plan Could Reduce Near-Term Revenue, Raise Depreciation",
+    "summary": "Nvidia plans to rent rather than sell its AI chips to some overseas customers, The Information reports. The shift could temporarily lower the company's reported revenue while increasing its depreciation expense, since Nvidia would keep the hardware on its own books.",
+    "link": "https://www.theinformation.com/articles/nvidias-chip-rental-plan-reduce-near-term-revenue-raise-depreciation",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-014",
+    "date": "2026-12-15",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "Cloudflare Strikes $8.6 Billion CPU Deal With U.S. AI Company",
+    "summary": "Cloudflare, known for content delivery and cybersecurity, is moving into cloud computing with an $8.6 billion contract to supply CPU capacity to an unnamed \"leading U.S.-based AI company.\" The deal marks a significant expansion of its data-center business into AI infrastructure.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-015",
+    "date": "2026-12-15",
+    "source": "The Rundown Tech",
+    "newsletter": "The Rundown Tech",
+    "title": "SpaceX calls wireless giants a 'cartel'",
+    "summary": "The prospect of SpaceX's Starlink Mobile, a satellite-plus-5G service targeted for early 2028, wiped about $50 billion off the combined market value of AT&T, Verizon and T-Mobile in a day. SpaceX CFO Bret Johnsen said the three carriers are effectively forming a \"cartel\" to block it, while AT&T has urged regulators to scrutinize SpaceX's spectrum deal and the incumbents are expanding their own satellite coverage.",
+    "link": "https://finance.yahoo.com/markets/article/spacex-says-att-verizon-and-t-mobile-are-freaked-out-by-starlink-mobile-104321167.html",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-15-016",
+    "date": "2026-12-15",
+    "source": "The Rundown Tech",
+    "newsletter": "The Rundown Tech",
+    "title": "Congress moves to lift supersonic flight ban",
+    "summary": "Congress sent President Trump the Supersonic Aviation Modernization Act, which would order the FAA to lift its 53-year-old ban on civilian supersonic flight over land as long as sonic booms do not reach the ground, with two years to set new noise standards. Boom Supersonic says its Overture airliner could cut up to 90 minutes from New York–Los Angeles flights and has orders and options for up to 130 jets.",
+    "link": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  }
+]
