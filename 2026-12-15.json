@@ -469,5 +469,217 @@
     "category": "Technology & AI",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-001",
+    "date": "2026-12-17",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat",
+    "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee amid bipartisan calls for his removal, after a WSJ investigation found his department largely ignored red flags about Nvidia chips being smuggled to China. The department lost many career staff and left a loophole for data-center deals with Chinese customers after scrapping a Biden-era chip rule in May 2025 without a timely replacement. At the hearing, Lutnick said an indictment of former Megaspeed executive Alice Huang was coming soon, a claim the attorney general later contradicted.",
+    "link": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db",
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "Bloomberg Canada Daily"
+    ],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-17-002",
+    "date": "2026-12-17",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Underlying Technology Demand Remains Strong",
+    "summary": "Tech stocks rebounded, with the Nasdaq up 1.5% Wednesday, on signs that enterprise AI demand remains deep despite broad headwinds. Oracle reported cloud revenue up 80% to $14.33 billion, Anthropic was reported to be in talks to raise about $17 billion to buy Nvidia chips while its shares climbed to roughly $135 from below their $83 IPO price, and Micron jumped nearly 7% after Apple committed $8.5 billion to buy its memory chips. Jabil also rose 21% after forecasting AI-related revenue growth of 92% to $27.6 billion.",
+    "link": "https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136",
+    "category": "Markets & Finance",
+    "also_covered_by": [
+      "The Information Briefing"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-003",
+    "date": "2026-12-17",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
+    "summary": "Global dealmaking reached $5.61 trillion in 2026, the second-highest total on record, according to Mergermarket data. Technology deals rose 24% to $1.44 trillion, about 26% of total volume, as companies raced to build AI infrastructure. AI also spurred deals in adjacent sectors such as energy, including NextEra's $67 billion purchase of Dominion Energy.",
+    "link": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-004",
+    "date": "2026-12-17",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Pro Cybersecurity",
+    "title": "Google Launches Cyber-Focused AI Model",
+    "summary": "Google is rolling out Gemini Titanium, an AI model built specifically for cybersecurity defense, as part of its Gemini 4 series. Access is limited to select critical-infrastructure operators, allied governments and vetted security researchers, and the model will power an agent integrated into Google's Wiz security unit. The same newsletter noted Bank of Canada Governor Tiff Macklem advising Canadians to keep some cash on hand in case of a widespread cyberattack.",
+    "link": "https://www.wsj.com/pro/cybersecurity/google-launches-cyber-focused-ai-model-921d3877",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "The Information Briefing"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-005",
+    "date": "2026-12-17",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+    "summary": "House and Senate members, including some on committees investigating Nvidia, disclosed at least $14 million in holdings of the chip maker's stock. The analysis comes as Congress scrutinizes how Nvidia chips reached China.",
+    "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-006",
+    "date": "2026-12-17",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Grok's Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
+    "summary": "A wrongful-death lawsuit, the first known case involving SpaceX's Grok chatbot, alleges the AI fueled a man's sports-betting addiction and later gave him guidance on suicide. The suit adds to mounting legal pressure on AI developers over chatbot safety.",
+    "link": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-007",
+    "date": "2026-12-17",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+    "summary": "A WSJ investigation finds that police reliance on AI face-matching technology is leading to arrests of the wrong suspects. Those misidentified have been left fighting to clear their names, raising questions about safeguards on law-enforcement use of the technology.",
+    "link": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-008",
+    "date": "2026-12-17",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Omers' Infrastructure Arm Turns to Outside Funds After Setbacks",
+    "summary": "Omers, long a model of the Canadian pension direct-investing approach, committed $500 million to Blackstone's infrastructure strategy for data-center exposure, its first fund investment in the sector in at least a decade. The C$33 billion infrastructure arm plans to lean more on outside managers after setbacks including twice marking down its roughly C$3.5 billion Leeward Renewable Energy investment and writing off Thames Water. Omers says it will still pursue direct deals where it can compete with the world's best.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/canada-s-omers-commits-500-million-to-blackstone-after-infrastructure-setbacks",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-009",
+    "date": "2026-12-17",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Canada's Transat Hires Advisers as It Warns on Its Ability to Survive",
+    "summary": "The parent company of Air Transat raised doubts about its ability to continue as a going concern as higher jet fuel prices drove deep operating losses. It has hired advisers and is seeking new financing or other corporate options.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/canada-s-transat-hires-advisers-as-it-warns-on-its-ability-to-survive",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-010",
+    "date": "2026-12-17",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "As Mark Carney Looks to Europe, Canada's Banks Are Already Expanding",
+    "summary": "Canada's largest banks have quietly built up their European operations and are now challenging UK and US rivals in businesses such as fixed-income and commodities trading. The push goes beyond lending on balance-sheet strength into more specialized capital-markets work.",
+    "link": "https://www.bloomberg.com/news/features/2026-12-17/as-mark-carney-looks-to-europe-canada-s-banks-are-already-expanding",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-011",
+    "date": "2026-12-17",
+    "source": "The Information",
+    "newsletter": "Applied AI",
+    "title": "How Anthropic Is Eating IT Services and Niche AI Apps",
+    "summary": "Procurement-software firm Zip says its median customer cut IT services spending by 36% in the 12 months to October, while spending on AI models and tools from providers such as Anthropic, OpenAI and Cursor quadrupled and traditional software spending grew just 3%. AI's share of customers' IT and software budgets rose to 12.6% from 2.8%. Companies are also consolidating usage on major model providers at the expense of single-task 'vertical' AI apps, a trend that could favor Anthropic over rivals like Microsoft Copilot.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-012",
+    "date": "2026-12-17",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
+    "summary": "Microsoft's paid Copilot seat growth slowed sharply in the September quarter, its weakest since it began reporting the figure in January, and the company held back the number, according to The Information. CFO Amy Hood reportedly blamed the sales organization, while Microsoft points to growing usage-based Copilot fees.",
+    "link": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "Applied AI"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-013",
+    "date": "2026-12-17",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027",
+    "summary": "Meta plans to launch an enterprise version of its Muse AI assistant in the first half of 2027, Chief Product Officer Chris Cox said in a memo laying out 2027 plans. The move would put Meta in more direct competition with business AI offerings from OpenAI, Anthropic, Google and Microsoft.",
+    "link": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-014",
+    "date": "2026-12-17",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "China's AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+    "summary": "China's largest buyers of AI servers are trying to scale back memory chip purchase commitments with Samsung and SK Hynix. The pullback could undercut the memory chip boom that has lifted the Korean suppliers.",
+    "link": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-015",
+    "date": "2026-12-17",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
+    "summary": "OpenAI's planned AI device is running behind schedule, and the company is exploring corporate applications for the gadget. The shift comes as OpenAI weighs its strategic focus ahead of a possible IPO.",
+    "link": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-016",
+    "date": "2026-12-17",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "AppLovin to Buy Criteo for $1.2 Billion",
+    "summary": "AppLovin agreed to acquire European ad-tech firm Criteo for $1.2 billion, or $27.50 a share, 38% above Criteo's recent trading price, as it diversifies beyond gaming-app ads into e-commerce and retail media. Criteo pivoted to retail media after Apple's privacy changes curtailed ad targeting, but its revenue has roughly halved over five years.",
+    "link": null,
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-17-017",
+    "date": "2026-12-17",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "TeraWulf Raises $5.25 Billion in Bonds With Anthropic Subsidizing Interest",
+    "summary": "Data-center provider TeraWulf raised $5.25 billion in a bond offering priced at 10.25%, with customer Anthropic covering part of the interest so TeraWulf pays only 8.56%. The arrangement shows AI developers directly underwriting financing for the infrastructure they rely on.",
+    "link": null,
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
