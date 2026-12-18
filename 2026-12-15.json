@@ -681,5 +681,333 @@
     "category": "Markets & Finance",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-001",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Five Key Takeaways From Lutnick's Fiery Senate Hearing",
+    "summary": "Commerce Secretary Howard Lutnick testified for more than three hours before the Senate Banking Committee, sparring with senators of both parties over AI chip smuggling that let Nvidia chips reach China. He defended export-control decisions as necessary to manage trade relations with China, disputed Treasury Secretary Scott Bessent's account of the Megaspeed blacklisting, and said former Megaspeed executive Alice Huang would be indicted soon, a claim the attorney general distanced himself from. One Democratic senator called for his resignation, while lawmakers also pressed him on his ties to Cantor Fitzgerald.",
+    "link": "https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7",
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "The Globe and Mail Business Brief",
+      "The Information Briefing"
+    ],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-18-002",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+    "summary": "The New York City Council approved the Delivery Protection Act, which lets Amazon use contracted delivery firms only if they meet new safety rules and can set their own workers' schedules. Amazon CEO Andy Jassy had warned the law would likely push the company to move delivery operations out of the city, raising costs for consumers. A similar bill is under consideration in Chicago, and the Teamsters are pushing the legislation in other cities.",
+    "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "The Information Briefing",
+      "The Rundown Tech"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-003",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Heard on the Street",
+    "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+    "summary": "The column argues that subtle accounting changes over the past two years have made the difference between Nvidia beating or missing its margin guidance. Over the past four quarters its gross margin barely moved and each time matched or beat the midpoint of prior guidance. While the government has not accused Nvidia of accounting violations, investors are now scrutinizing areas where management uses subjective judgments.",
+    "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+    "category": "Markets & Finance",
+    "also_covered_by": [
+      "WSJ Morning Download"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-004",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
+    "summary": "John Doerr is backing Tom Health, an AI digital-health company spun out of Lumeris that aims to give every American a personal AI doctor working alongside human physicians. By the end of 2027 it plans to ingest records from 3 million consenting patients across 15 states and scale to a dozen large health systems; it already powers an AI agent at Louisiana's Ochsner Health. Doerr expects AI to be authorized as a form of medicine by regulators within about five years.",
+    "link": "https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-005",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Morning Download",
+    "title": "Manufacturing a Return on AI",
+    "summary": "A Tata Consultancy Services survey of 302 senior manufacturing leaders found that 70% had seen plant expansions of technically successful AI projects blocked because expected returns fell short, with integration and computing infrastructure the main cost barriers. Only 14% said most initiatives past their benefit dates hit financial targets on time, though 86% of those running AI in production reported margin gains of at least one percentage point.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-006",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+    "summary": "Bank executives have been rattled by waves of cyberattacks carried out with AI-enhanced speed and sophistication. Several of the largest banks have internally concluded with high probability that China and other state actors are behind a significant share of the attacks.",
+    "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+    "category": "Markets & Finance",
+    "also_covered_by": [
+      "WSJ Pro Cybersecurity"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-007",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Pro Cybersecurity",
+    "title": "Cyberattacks Affect Nearly 40 State Unemployment Offices",
+    "summary": "A wave of cyberattacks has hit close to 40 state unemployment-insurance systems, according to a federal official, far more than previously reported. Some systems were breached while others repelled attacks, and several states temporarily took systems offline to apply security updates. Separately, the State Department took some systems down while investigating a suspected intrusion.",
+    "link": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-008",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Pro Cybersecurity",
+    "title": "North Korean Hackers Stole $7.4 Billion in Crypto in 2026",
+    "summary": "Blockchain analytics firm TRM Labs estimates North Korea-sponsored hackers stole $7.4 billion in cryptocurrency in 2026, about 83% of the nearly $9 billion taken in crypto heists this year. That is up sharply from $1.8 billion attributed to North Korea in 2025.",
+    "link": null,
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-009",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Chinese Researcher Stirs Encryption Fears With Claim of AI Breakthrough",
+    "summary": "A Chinese researcher has claimed an AI-assisted breakthrough suggesting that conventional computers could one day break the cryptographic algorithms that secure bitcoin and much of the internet. The claim has raised concerns among security experts about the durability of current encryption standards.",
+    "link": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-010",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+    "summary": "OpenAI has reversed a reorganization of its safety teams made over the summer. The executive who had overseen those teams clashed with some researchers over model safeguards and the role of third-party assessments.",
+    "link": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-011",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Future of Everything",
+    "title": "First-Ever Blood Test That Looks for Dozens of Cancers Gets U.S. Approval",
+    "summary": "The FDA approved Grail's Galleri, the first blood test cleared to screen adults 50 and older for dozens of cancers by detecting tumor DNA fragments and predicting where the cancer originated. Grail cut the price from $949 to $799 on approval day, but critics note it detected only 106 of 303 cancers in one trial and a large UK study found no significant reduction in advanced diagnoses.",
+    "link": "https://www.wsj.com/health/healthcare/first-ever-blood-test-that-looks-for-dozens-of-cancers-gets-u-s-approval-2807be27",
+    "category": "Science & Health",
+    "also_covered_by": [
+      "The Rundown Tech"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-012",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Future of Everything",
+    "title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma",
+    "summary": "Compass Pathways is preparing to commercialize synthetic psilocybin as the first federally approved psychedelic drug in the U.S., targeting treatment-resistant depression that affects about 4 million Americans. The company filed with the FDA in November, is already producing capsules, and aims for a U.S. launch in the first half of 2027 pending approval and drug rescheduling.",
+    "link": "https://www.wsj.com/health/pharma/the-biotech-company-bringing-magic-mushrooms-to-big-pharma-8f8c92c5",
+    "category": "Science & Health",
+    "also_covered_by": [
+      "The Rundown Tech"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-013",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Future of Everything",
+    "title": "Exoskeletons and Sock Robots to Aid Japan's 100,000 Centenarians",
+    "summary": "With more than 100,000 centenarians, Japan is testing technology to keep its elderly self-sufficient, including the AIREC care robot, Cyberdyne's HAL exoskeleton that reads nerve signals, and ViXion's $700 autofocusing glasses. Researchers aim for AIREC to work autonomously in hospitals and care homes within three to five years, while exoskeletons costing tens of thousands of dollars are used in government-subsidized rehabilitation.",
+    "link": "https://www.wsj.com/tech/exoskeletons-and-sock-robots-to-aid-japans-100-000-centenarians-f34ca598",
+    "category": "Science & Health",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-014",
+    "date": "2026-12-18",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ CMO Today",
+    "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
+    "summary": "Nike's fiscal second-quarter revenue fell 11% to $11.02 billion, missing forecasts, with North American sales down 8%. Executives have said it will take 18 months or more for revenue to return to growth, and the company is shifting marketing dollars from global campaigns to country-level efforts. A Grand Theft Auto VI tie-in sold nearly 100,000 pairs of Air Force 1s in a week.",
+    "link": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-015",
+    "date": "2026-12-18",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Congress passes bill that could bar Chinese EVs from entering the U.S. from Canada",
+    "summary": "The House voted 405–7 to pass the Connected Vehicle Security Act a day after unanimous Senate approval, sending Trump a bill that would keep vehicles designed or made in China, Russia, Iran and North Korea out of the U.S. market for at least 15 years starting Jan. 1, 2027. The measure could bar Chinese-made EVs from crossing into the U.S. from Canada, even for short trips.",
+    "link": null,
+    "category": "Politics & Policy",
+    "also_covered_by": [
+      "The Rundown Tech"
+    ],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-016",
+    "date": "2026-12-18",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "Alberta says criminal group accessed and distributed personal data of thousands of residents",
+    "summary": "The Alberta government said a criminal group accessed and publicly released personal information belonging to thousands of residents. The disclosure comes amid a series of cyberattacks on Canadian public institutions, including a breach of Nova Scotia government networks.",
+    "link": null,
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-017",
+    "date": "2026-12-18",
+    "source": "The Globe and Mail",
+    "newsletter": "The Globe and Mail Business Brief",
+    "title": "When does the holiday season start? We tracked 'Christmas creep'",
+    "summary": "The Globe's data team examined retailer ads, eggnog sales, music charts and temperatures to determine when the Christmas season begins. Canadian retailers such as IKEA and Walmart began holiday campaigns as early as Oct. 1, Statistics Canada data show eggnog sales starting earlier each year since the mid-2000s, and Christmas songs filled a record eight of Spotify Canada's top 10 by early December.",
+    "link": null,
+    "category": "Culture & Ideas",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-018",
+    "date": "2026-12-18",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Fiera Capital Ends Dual-Class Shares as Founder Hands Over Control",
+    "summary": "Fiera Capital shares jumped 33% after founder Jean-Guy Desjardins said an entity he controls will convert its special voting shares into common shares by May 1, giving up control of the firm. The Montreal-based asset manager oversees more than C$150 billion.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/fiera-capital-ends-dual-class-shares-founder-hands-over-control",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-019",
+    "date": "2026-12-18",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
+    "summary": "Quebec asked banks to review internal processes to avoid collisions on future bond issues after U.S. hyperscalers disrupted the Canadian-dollar market. Alphabet and Amazon raised C$28.5 billion in Canadian-dollar bonds this year, creating pricing problems for other issuers including provinces.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals",
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-020",
+    "date": "2026-12-18",
+    "source": "Bloomberg",
+    "newsletter": "Bloomberg Canada Daily",
+    "title": "Canada Has Pledged $250 Billion Investment in India, Goyal Says",
+    "summary": "India's commerce minister Piyush Goyal said Canada committed to $250 billion of foreign direct investment in India over 15 years as part of the trade deal signed last week. He said India may take remedial measures if Canada falls short of the target.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-18/canada-has-pledged-250-billion-investment-in-india-goyal-says",
+    "category": "Global Economy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-021",
+    "date": "2026-12-18",
+    "source": "TechCrunch",
+    "newsletter": "The Rundown Tech",
+    "title": "TikTok hit with $2B fine for addictive design",
+    "summary": "The European Commission fined TikTok €1.91 billion ($2.04 billion), the largest penalty yet under the Digital Services Act, for failing to assess and curb risks from infinite scroll, autoplay and personalized recommendations. TikTok must submit a plan by the end of May 2027 to disable infinite scroll, add screen-time breaks and block minors at night, and it plans to appeal.",
+    "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-022",
+    "date": "2026-12-18",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "Senate Banking Committee Calls Nvidia's Entire Board to Testify",
+    "summary": "The Senate Banking Committee is calling all of Nvidia's directors to testify, publicly or in staff interviews, as it investigates the company's export-control compliance after the Megaspeed chip-smuggling scandal. The column notes there is little precedent beyond Enron's board appearing before a Senate panel in 2002, and argues the move will keep Nvidia's turmoil in the headlines for months.",
+    "link": null,
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-023",
+    "date": "2026-12-18",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "Software Companies Pull Back on Key AI Metric Disclosures",
+    "summary": "Several major software companies stopped reporting key AI metrics with their latest results, which the column links to the renewed sell-off in software stocks since late October. Microsoft did not update paid Microsoft 365 Copilot subscriptions, Salesforce skipped its Agentforce annualized revenue figure, and Adobe said it will report annualized recurring revenue only yearly after ARR growth fell short.",
+    "link": null,
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-024",
+    "date": "2026-12-18",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "Micron's Revenue Surges 367% as Memory Bust Fears Grow",
+    "summary": "Micron reported a 367% jump in revenue for its fiscal first quarter ended Dec. 3, with net income rising to $47.2 billion from $5.24 billion, and projected 185% growth next quarter. Investors remain wary of a cyclical downturn as Chinese AI server buyers seek to cut long-term memory contracts, and Micron shares have fallen to about $859 from a June high of $1,211.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-025",
+    "date": "2026-12-18",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Stripe Tests a Way for Shopping Agents to Earn Commissions",
+    "summary": "Stripe is quietly testing a mechanism that would let AI shopping agents earn commissions on purchases they help complete. Whether retailers will adopt the model remains a major open question.",
+    "link": "https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-18-026",
+    "date": "2026-12-18",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "How New U.S. Chip Restrictions Stalled a Qatari Firm's Data Center Deal Talks",
+    "summary": "New U.S. restrictions on AI chip exports have stalled a Qatari firm's talks to acquire data centers in Asia. The case illustrates how tightened export controls are complicating Gulf investors' push into AI infrastructure.",
+    "link": "https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
