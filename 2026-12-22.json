@@ -730,5 +730,29 @@
     "category": "Global Economy",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-26-001",
+    "date": "2026-12-26",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+    "summary": "Data left behind by North Korean operatives shows they relied on chatbots at almost every stage of a hacking scheme, the Journal reports. The operation hit more than 1,400 victims, and the FBI puts the amount stolen at $400 million.",
+    "link": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-26-002",
+    "date": "2026-12-26",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Big Tech's Worst Nightmare Is a Lawyer From New Mexico",
+    "summary": "New Mexico Attorney General Raúl Torrez, who won billions of dollars from Meta, has likened the AI race to nuclear weapons. Critics argue his approach is costing jobs, while supporters say he is stepping in where Washington has not acted.",
+    "link": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
