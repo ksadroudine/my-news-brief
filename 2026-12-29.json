@@ -1,0 +1,86 @@
+[
+  {
+    "id": "2026-12-29-001",
+    "date": "2026-12-29",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Google Says Hackers Stole Code From Two Gemini Models",
+    "summary": "Google disclosed that hackers stole code from two of its Gemini AI models and said it is working with the FBI to identify the attacker. Other news reports name the models as Gemini 4 Hydrogen and Gemini 4 Carbon and say the intruder entered a cloud testing environment on December 24 and 25. Google reportedly found no sign that customer or user data was accessed.",
+    "link": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-29-002",
+    "date": "2026-12-29",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Democrats Turn Up Heat on AI's Top Executives",
+    "summary": "Democratic lawmakers want to question Elon Musk, Mark Zuckerberg, Sam Altman and other AI leaders about the risks posed by the technology. Other news reports say the executives have been called to a House Energy and Commerce Committee hearing in February, after Democrats take control of the chamber.",
+    "link": "https://www.wsj.com/tech/ai/democrats-turn-up-heat-on-ais-top-executives-48853c90",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-29-003",
+    "date": "2026-12-29",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Heard on the Street",
+    "title": "The Misguided Government Rule Creating AI Blind Spots",
+    "summary": "The Journal's Heard on the Street column criticizes a government rule that it says leaves investors guessing about who AI companies' customers are. It argues that customer names have become vital information because of circular deals and chip-smuggling investigations.",
+    "link": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-29-004",
+    "date": "2026-12-29",
+    "source": "The Information",
+    "newsletter": "Applied AI",
+    "title": "Anthropic's New Data Policy for Opus Model Sparks Backlash",
+    "summary": "Anthropic will by default keep usage data for 30 days when customers access Claude Opus 5.6 through its API, ending the zero-retention guarantee it had widely offered on Opus models. Software providers that promise not to store their own customers' data say the change limits their use of the model, and Palantir's software does not offer it. Anthropic says the policy helps it detect sophisticated cyberattacks, while OpenAI is testing a program that would keep customer data encrypted during processing.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-29-005",
+    "date": "2026-12-29",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Anthropic's Loss Could Be OpenAI's Win",
+    "summary": "A column by The Information's Stephanie Palazzolo argues that OpenAI should take advantage of a stretch of bad publicity for Anthropic. The email alert gives only the headline and premise, without the supporting detail.",
+    "link": "https://www.theinformation.com/articles/anthropics-loss-openais-win",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-29-006",
+    "date": "2026-12-29",
+    "source": "The Rundown Tech",
+    "newsletter": "The Rundown Tech",
+    "title": "Tesla's door-handle probe just grew 21-fold",
+    "summary": "U.S. safety regulators widened their investigation of Tesla's electronic door handles to an estimated 3.7 million vehicles, covering the Model S, X, 3 and Y and the Cybertruck. Of 34 filings about the handles, 29 allege that someone was trapped inside and at least 18 describe a child shut in. The suspected cause is a dead low-voltage battery, which can disable handles that have no mechanical backup on the outside.",
+    "link": "https://www.wsj.com/business/autos/nhtsa-expands-tesla-door-handle-probe-eafab289",
+    "category": "Business & Strategy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-29-007",
+    "date": "2026-12-29",
+    "source": "The Rundown Tech",
+    "newsletter": "The Rundown Tech",
+    "title": "A cyberattack knocked 'Nature' offline for days",
+    "summary": "Springer Nature, which publishes Nature and more than 3,000 other journals, took its research platforms offline on December 24 after detecting a cybersecurity incident. The outage also halted the submission and peer-review system used by more than 1,000 journals. The company says it has no evidence so far that research records were affected and expected a phased return starting the week of December 28.",
+    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "category": "Science & Health",
+    "also_covered_by": [],
+    "priority_pick": false
+  }
+]
