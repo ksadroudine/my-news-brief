@@ -82,5 +82,115 @@
     "category": "Science & Health",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-001",
+    "date": "2026-12-30",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Meta's AI Chief Under Fire for Remarks Disparaging Humans",
+    "summary": "Meta AI chief Alexandr Wang apologized for language Wang called \"totally dumb and wrong\" after a recording of remarks to startup founders last summer became public. According to The Information, the New York Times obtained the recording, in which Wang used a slur for humans and worried aloud about tech giants siphoning off human society and the economy. Wang said the comments were taken out of context.",
+    "link": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df",
+    "category": "Technology & AI",
+    "also_covered_by": [
+      "The Information Briefing"
+    ],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-30-002",
+    "date": "2026-12-30",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Inside Meta's Billion-Dollar Push to Gobble Up the World's Books",
+    "summary": "Recent court filings show that Meta pirated books extensively and then turned to scanning physical copies as it tried to keep pace with AI competitors. Other news reports on unsealed filings say the effort, called Project Vellum, included plans to buy and scan as many as 20 million books.",
+    "link": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-003",
+    "date": "2026-12-30",
+    "source": "The Logic",
+    "newsletter": "The Logic",
+    "title": "The value of Canadian AI acquisitions nearly doubled in 2026",
+    "summary": "The total value of acquisitions of Canadian AI companies almost doubled this year, The Logic reports. Worldwide competition for AI talent and technology is driving the demand, even as Canada has difficulty building its own companies into global players.",
+    "link": "https://thelogic.co/news/canada-ai-deals-mergers-acquisitions-2026/",
+    "category": "Canadian Business",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-004",
+    "date": "2026-12-30",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI's Jalapeño Chips",
+    "summary": "Oracle has arranged a loan of as much as $15.7 billion from Broadcom to buy the custom data center chips that Broadcom developed with OpenAI, according to two people familiar with the deal. It is described as the first financing of its kind for OpenAI, and the money can be drawn in installments over several years. Both companies disclosed parts of the loan in regulatory filings without saying which chips it would fund.",
+    "link": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-005",
+    "date": "2026-12-30",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump",
+    "summary": "Intel CEO Lip-Bu Tan has spoken favorably of an unnamed startup that Intel might one day buy. The Information reports that it could be RosaicLabs, a chipmaker with close ties to Tan. Reuters reported in July that Intel was giving RosaicLabs access to its Atom processor technology.",
+    "link": "https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-006",
+    "date": "2026-12-30",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "The Google Model Hack Should Spur Better Security, Experts Say",
+    "summary": "Security experts told The Information that AI developers have been working with protections far weaker than a technology of national importance requires. The comments follow Google's disclosure that an intruder copied code from versions of two Gemini 4 models on December 24 and 25. The email alert gives only the article's premise.",
+    "link": "https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-007",
+    "date": "2026-12-30",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "I Tried to Track Insurers' AI Debt Holdings—It Wasn't Easy",
+    "summary": "Insurers are buying large amounts of AI-related debt, but details of what they hold are difficult to find, The Information's Dakin Campbell reports. The email alert gives only the article's premise, without figures.",
+    "link": "https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy",
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-008",
+    "date": "2026-12-30",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "SpaceX Seeks Permission for Lunarlink Moon Satellite Network",
+    "summary": "SpaceX has asked the U.S. government for permission to launch a satellite network called Lunarlink to provide communications for future moon missions. The network would have more than 600 satellites.",
+    "link": null,
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-30-009",
+    "date": "2026-12-30",
+    "source": "The Information",
+    "newsletter": "The Information Briefing",
+    "title": "Court Orders Temporary Halt to Single-Stock Perpetual Futures Trading",
+    "summary": "A federal court ordered U.S. regulators to temporarily stop trading of single-stock perpetual futures on Kalshi, Coinbase and Kraken-owned Bitnomial. The halt applies while the court considers a final decision in a legal challenge to the recently approved product. A judge had declined to stop the trading in early November, according to other news reports.",
+    "link": null,
+    "category": "Markets & Finance",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
