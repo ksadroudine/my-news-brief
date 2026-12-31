@@ -192,5 +192,53 @@
     "category": "Markets & Finance",
     "also_covered_by": [],
     "priority_pick": false
+  },
+  {
+    "id": "2026-12-31-001",
+    "date": "2026-12-31",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+    "summary": "The NSA and U.S. cybersecurity agencies confirmed that AI has identified potential weaknesses in the math behind a type of encryption used by web browsers and bitcoin. They are urging organizations to move off older encryption more quickly. Earlier in December, the NSA had told operators of national security systems to speed up their shift to post-quantum cryptography, according to other news reports.",
+    "link": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": true
+  },
+  {
+    "id": "2026-12-31-002",
+    "date": "2026-12-31",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+    "summary": "The FAA signed an agreement that allows the U.S. government to own up to 10% of Air Space Intelligence, a startup that provides an air-traffic management tool. The agency awarded the company a 12-year contract worth up to about $876 million in June, according to other news reports.",
+    "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-31-003",
+    "date": "2026-12-31",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Tech That Will Change Your Life in 2027",
+    "summary": "The Wall Street Journal's annual technology outlook expects rapid change in 2027 across vibe coding, AI agents, humanoid robots and military technology. The email alert gives only the article's themes, without individual predictions.",
+    "link": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2026-12-31-004",
+    "date": "2026-12-31",
+    "source": "The Information",
+    "newsletter": "The Information (article alert)",
+    "title": "Predictions 2027: Musk Will Give Up on Frontier AI",
+    "summary": "The Information's Aaron Tilley predicts that Elon Musk will stop pursuing frontier AI in 2027 and concentrate instead on selling computing capacity. The piece is a forecast, and the email alert gives only its premise, without the supporting argument.",
+    "link": "https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
   }
 ]
