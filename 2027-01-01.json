@@ -1,0 +1,62 @@
+[
+  {
+    "id": "2027-01-01-001",
+    "date": "2027-01-01",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+    "summary": "AI has generated a surge of work for law firms that had worried the technology would hurt their business, with demand ranging from copyright disputes to new data centers. One lawyer likened the volume of AI-related work to an all-you-can-eat buffet, though some warning signs remain. Separate industry coverage put large-firm revenue growth at nearly 12% in the first half of 2026.",
+    "link": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+    "category": "Professional Services",
+    "also_covered_by": [],
+    "priority_pick": true
+  },
+  {
+    "id": "2027-01-01-002",
+    "date": "2027-01-01",
+    "source": "Wall Street Journal",
+    "newsletter": "WSJ Latest in Artificial Intelligence",
+    "title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
+    "summary": "Autonomous excavators are being put to work in a construction industry contending with flat productivity, an aging workforce and its largest projects ever. The article argues that these heavy machines, rather than humanoids, represent the more consequential shift in robotics.",
+    "link": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2027-01-01-003",
+    "date": "2027-01-01",
+    "source": "The Rundown Tech",
+    "newsletter": "The Rundown Tech",
+    "title": "Snap to pay up to $500M over child-safety claims",
+    "summary": "Snap agreed to settle state claims that it designed Snapchat to hook children and misled the public about the risks, without admitting wrongdoing. It expects to pay about $350 million over eight years, rising to as much as $500 million if every eligible jurisdiction joins. Teens in participating jurisdictions would get a default 90-minute daily scrolling limit and lose feed access from midnight to 6 a.m.; the deal still needs court approval.",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/snap-agrees-to-pay-as-much-as-500-million-to-settle-with-states",
+    "category": "Politics & Policy",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2027-01-01-004",
+    "date": "2027-01-01",
+    "source": "The Rundown Tech",
+    "newsletter": "The Rundown Tech",
+    "title": "5 tech predictions for 2027, ranked by the odds",
+    "summary": "The Rundown puts 90% odds on waste heat from two Microsoft data centers in Finland warming nearby homes this year, and 80% on FDA approval of Merck and Moderna's personalized mRNA cancer vaccine. It gives Apple a 75% chance of passing Samsung in foldable phone shipments, Uber a 60% chance of offering air taxis in Dubai, and Vast a 55% chance of launching its private Haven-1 space station.",
+    "link": "https://tech.therundown.ai/p/the-biggest-tech-breakthroughs-to-watch-in-2027",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  },
+  {
+    "id": "2027-01-01-005",
+    "date": "2027-01-01",
+    "source": "The Rundown Tech",
+    "newsletter": "The Rundown Tech",
+    "title": "6 hardware launches to watch in 2027",
+    "summary": "Expected 2027 devices include a 20th-anniversary iPhone, Apple smart glasses, camera-equipped AirPods, a handheld Xbox and $1,300 Meta VR glasses, with several of these based on reports rather than announcements. OpenAI is also expected to show its first device, reportedly a screen-free speaker designed with Jony Ive that could cost up to $400. AI-driven demand is keeping memory prices high, which could make new hardware more expensive.",
+    "link": "https://tech.therundown.ai/p/the-biggest-tech-breakthroughs-to-watch-in-2027",
+    "category": "Technology & AI",
+    "also_covered_by": [],
+    "priority_pick": false
+  }
+]
